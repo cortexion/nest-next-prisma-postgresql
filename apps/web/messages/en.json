@@ -1,0 +1,53 @@
+{
+  "Home": {
+    "badge": "Shareable maps",
+    "title": "Your maps",
+    "subtitle": "Create a map, drop markers, share the link.",
+    "newMapName": "New map name",
+    "placeholder": "Baltic trip, Coffee shops…",
+    "region": "Region",
+    "create": "Create map",
+    "creating": "Creating…",
+    "loading": "Loading maps…",
+    "empty": "No maps yet. Create your first one above.",
+    "markersCount": "{count} markers",
+    "errorLoad": "Failed to load maps",
+    "errorCreate": "Failed to create map"
+  },
+  "Regions": {
+    "finland": "Finland",
+    "nordic": "Nordic countries",
+    "usa": "USA",
+    "australia-nz": "Australia and New Zealand"
+  },
+  "MapDetail": {
+    "back": "All maps",
+    "markersCount": "{count} markers",
+    "shareCode": "share code",
+    "clickHint": "Click the map to drop a marker",
+    "deleteMap": "Delete map",
+    "deletingMap": "Deleting…",
+    "deleteMapConfirm": "Delete map “{name}”? This cannot be undone.",
+    "deleteMarker": "Delete",
+    "deleteMarkerConfirm": "Delete marker “{name}”?",
+    "editMarker": "Edit",
+    "save": "Save",
+    "newMarkerAt": "New marker at",
+    "placeName": "Place name",
+    "saveMarker": "Save marker",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "loadingMap": "Loading map…",
+    "notFound": "Map not found",
+    "errorSaveMarker": "Failed to save marker",
+    "errorDeleteMap": "Failed to delete map",
+    "errorDeleteMarker": "Failed to delete marker",
+    "errorEditMarker": "Failed to edit marker"
+  },
+  "Locale": {
+    "en": "English",
+    "fi": "Finnish",
+    "sv": "Swedish"
+  }
+}

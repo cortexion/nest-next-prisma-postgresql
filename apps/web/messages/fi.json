@@ -1,0 +1,53 @@
+{
+  "Home": {
+    "badge": "Jaettavat kartat",
+    "title": "Karttasi",
+    "subtitle": "Luo kartta, lisää merkkejä ja jaa linkki.",
+    "newMapName": "Uuden kartan nimi",
+    "placeholder": "Itämeren matka, kahvilat…",
+    "region": "Alue",
+    "create": "Luo kartta",
+    "creating": "Luodaan…",
+    "loading": "Ladataan karttoja…",
+    "empty": "Ei karttoja vielä. Luo ensimmäinen yllä.",
+    "markersCount": "{count} merkkiä",
+    "errorLoad": "Karttojen lataus epäonnistui",
+    "errorCreate": "Kartan luonti epäonnistui"
+  },
+  "Regions": {
+    "finland": "Suomi",
+    "nordic": "Pohjoismaat",
+    "usa": "Yhdysvallat",
+    "australia-nz": "Australia ja Uusi-Seelanti"
+  },
+  "MapDetail": {
+    "back": "Kaikki kartat",
+    "markersCount": "{count} merkkiä",
+    "shareCode": "jakokoodi",
+    "clickHint": "Napsauta karttaa lisätäksesi merkin",
+    "deleteMap": "Poista kartta",
+    "deletingMap": "Poistetaan…",
+    "deleteMapConfirm": "Poistetaanko kartta “{name}”? Tätä ei voi perua.",
+    "deleteMarker": "Poista",
+    "deleteMarkerConfirm": "Poistetaanko merkki “{name}”?",
+    "editMarker": "Muokkaa",
+    "save": "Tallenna",
+    "newMarkerAt": "Uusi merkki kohdassa",
+    "placeName": "Paikan nimi",
+    "saveMarker": "Tallenna merkki",
+    "saving": "Tallennetaan…",
+    "cancel": "Peruuta",
+    "loading": "Ladataan…",
+    "loadingMap": "Ladataan karttaa…",
+    "notFound": "Karttaa ei löytynyt",
+    "errorSaveMarker": "Merkin tallennus epäonnistui",
+    "errorDeleteMap": "Kartan poisto epäonnistui",
+    "errorDeleteMarker": "Merkin poisto epäonnistui",
+    "errorEditMarker": "Merkin muokkaus epäonnistui"
+  },
+  "Locale": {
+    "en": "English",
+    "fi": "Suomi",
+    "sv": "Ruotsi"
+  }
+}

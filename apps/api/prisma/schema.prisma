@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client"              // ← changed from prisma-client-js
+  output   = "../src/generated/prisma"    // ← required in Prisma 7
+}
+
+datasource db {
+  provider = "postgresql"
+  // url is NO longer here — it lives in prisma.config.ts
+}
+
+model Map {
+  id         String    @id @default(cuid())
+  slug       String    @unique
+  name       String
+  creatorIP  String
+  region     String    @default("finland") // finland | nordic | usa | australia-nz
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  deletedAt  DateTime?
+
+  markers    Marker[]
+}
+
+model Marker {
+  id        String   @id @default(cuid())
+  name      String
+  lat       Float
+  lng       Float
+  creatorIP String   @default("unknown")
+  createdAt DateTime @default(now())
+
+  mapId     String
+  map       Map      @relation(fields: [mapId], references: [id], onDelete: Cascade)
+
+  @@index([mapId])
+}

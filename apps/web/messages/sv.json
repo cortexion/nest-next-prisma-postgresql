@@ -1,0 +1,53 @@
+{
+  "Home": {
+    "badge": "Delningsbara kartor",
+    "title": "Dina kartor",
+    "subtitle": "Skapa en karta, placera markörer och dela länken.",
+    "newMapName": "Nytt kartnamn",
+    "placeholder": "Östersjöresa, Kaffeställen…",
+    "region": "Region",
+    "create": "Skapa karta",
+    "creating": "Skapar…",
+    "loading": "Laddar kartor…",
+    "empty": "Inga kartor än. Skapa din första ovan.",
+    "markersCount": "{count} markörer",
+    "errorLoad": "Kunde inte ladda kartor",
+    "errorCreate": "Kunde inte skapa karta"
+  },
+  "Regions": {
+    "finland": "Finland",
+    "nordic": "Nordiska länder",
+    "usa": "USA",
+    "australia-nz": "Australien och Nya Zeeland"
+  },
+  "MapDetail": {
+    "back": "Alla kartor",
+    "markersCount": "{count} markörer",
+    "shareCode": "delningskod",
+    "clickHint": "Klicka på kartan för att placera en markör",
+    "deleteMap": "Ta bort karta",
+    "deletingMap": "Tar bort…",
+    "deleteMapConfirm": "Vill du ta bort kartan “{name}”? Detta kan inte ångras.",
+    "deleteMarker": "Ta bort",
+    "deleteMarkerConfirm": "Vill du ta bort markören “{name}”?",
+    "editMarker": "Redigera",
+    "save": "Spara",
+    "newMarkerAt": "Ny markör vid",
+    "placeName": "Platsnamn",
+    "saveMarker": "Spara markör",
+    "saving": "Sparar…",
+    "cancel": "Avbryt",
+    "loading": "Laddar…",
+    "loadingMap": "Laddar karta…",
+    "notFound": "Kartan hittades inte",
+    "errorSaveMarker": "Det gick inte att spara markören",
+    "errorDeleteMap": "Det gick inte att ta bort kartan",
+    "errorDeleteMarker": "Det gick inte att ta bort markören",
+    "errorEditMarker": "Det gick inte att redigera markören"
+  },
+  "Locale": {
+    "en": "Engelska",
+    "fi": "Finska",
+    "sv": "Svenska"
+  }
+}

@@ -1,0 +1,25 @@
+# Install / update whole workspace
+pnpm install
+
+# Run only the API
+pnpm --filter api start:dev
+
+# Run only the web app
+pnpm --filter web dev
+
+# Run both in parallel (if both have a matching script)
+pnpm -r --parallel run start:dev
+
+# Add a dependency only to the API
+pnpm --filter api add some-package
+
+# Add a dependency only to the web app
+pnpm --filter web add some-package
+
+# Add a dependency to the root (shared tooling)
+pnpm add -w some-dev-tool
+
+# Migrations:
+pnpm --filter api exec prisma migrate dev --name init_maps
+# or
+pnpm --filter api exec prisma db push

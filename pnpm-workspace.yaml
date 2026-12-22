@@ -1,0 +1,13 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+# Recommended for NestJS (avoids reflect-metadata / decorator issues)
+allowBuilds:
+  '@parcel/watcher': set this to true or false
+  '@prisma/engines': true
+  '@swc/core': set this to true or false
+  prisma: true
+  unrs-resolver: true
+
+nodeLinker: hoisted
