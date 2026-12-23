@@ -1,2 +1,0 @@
-ALTER TABLE "Marker"
-ADD COLUMN "creatorIP" TEXT NOT NULL DEFAULT 'unknown';

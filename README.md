@@ -87,13 +87,14 @@ For a new database:
 
 ```bash
 pnpm --dir apps/api exec prisma migrate deploy
-pnpm --dir apps/api exec prisma generate
 ```
 
-For an existing database that was created outside Prisma migrations, apply the current marker ownership migration directly:
+The API build generates the Prisma client before compiling.
+
+For an existing database that already has the current schema but was created outside Prisma migrations, mark the baseline migration as applied once:
 
 ```bash
-pnpm --dir apps/api exec prisma db execute --file prisma/migrations/20261221182551_add_marker_creator_ip/migration.sql
+pnpm --dir apps/api exec prisma migrate resolve --applied 20261026000000_initial_schema
 ```
 
 After changing the Prisma schema, generate the client:
@@ -101,6 +102,29 @@ After changing the Prisma schema, generate the client:
 ```bash
 pnpm --dir apps/api exec prisma generate
 ```
+
+## Deploying on Render
+
+Create separate Node web services for the API and web app from the repository root on the `main` branch. Keep each service's root directory at the repository root so pnpm can use the workspace lockfile.
+
+API service:
+
+```text
+Build: pnpm install --frozen-lockfile && pnpm --filter api build
+Start: pnpm --filter api start:prod
+Pre-deploy: pnpm --filter api exec prisma migrate deploy
+```
+
+Set `DATABASE_URL` to the Neon connection string. If using a pooled URL for the app, also set `DIRECT_URL` to Neon's direct URL for migrations. Set `WEB_ORIGIN` to the deployed web service's origin, without a trailing slash.
+
+Web service:
+
+```text
+Build: pnpm install --frozen-lockfile && pnpm --filter web build
+Start: pnpm --filter web start
+```
+
+Set `NEXT_PUBLIC_API_URL` to the API service URL with `/api` appended. This variable must be set before the web build.
 
 ## Running locally
 
